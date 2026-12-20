@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <div class="login-container" id="loginSection">
+        <div class="login-card">
+            <h1>Library Management</h1>
+            <p>Welcome back! Login to continue.</p>
+
+            <form id="loginForm">
+                <input type="email" id="email"
+                       placeholder="Email address" required>
+
+                <input type="password" id="password"
+                       placeholder="Password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="message"></p>
+        </div>
+    </div>
+
+    <div id="dashboardSection" class="hidden">
+        <header>
+            <h2>Library Management System</h2>
+            <button id="logoutButton">Logout</button>
+        </header>
+
+        <main class="dashboard">
+            <h1 id="welcomeMessage">Welcome!</h1>
+            <p id="roleMessage"></p>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Books</h3>
+                    <p id="bookCount">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Your Role</h3>
+                    <p id="userRole">-</p>
+                </div>
+            </div>
+
+         
+<div id="adminPanel" class="admin-panel hidden">
+    <h2>Add New Book</h2>
+
+    <form id="addBookForm">
+        <input type="text" id="bookTitle"
+               placeholder="Book Title" required>
+
+        <input type="text" id="bookAuthor"
+               placeholder="Author" required>
+
+        <input type="text" id="bookIsbn"
+               placeholder="ISBN" required>
+
+        <input type="number" id="bookQuantity"
+               placeholder="Quantity" min="0" required>
+
+        <button type="submit">Add Book</button>
+    </form>
+
+    <p id="bookMessage"></p>
+</div>
+
+<h2>Available Books</h2>
+<div id="bookList" class="book-list"></div>
+<div id="memberPanel" class="hidden">
+    <h2>My Borrowing History</h2>
+    <div id="myBorrowings" class="book-list"></div>
+</div>
+ 
+        </main>
+    </div>
+
+</body>
+</html>

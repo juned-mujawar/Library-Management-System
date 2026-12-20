@@ -1,0 +1,8 @@
+
+package com.example.library_management.entity;
+
+public enum BorrowStatus {
+    ISSUED,
+    RETURNED
+}
+
